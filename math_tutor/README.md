@@ -18,6 +18,22 @@ file refer to that commit.
 The name `MATHTUT.BAS` is a guess based on `MATHTUT.DAT`, the data file the
 program reads; the printout doesn't give one.
 
+## Running it
+
+On a Mac with Apple's command line tools, from the top of the repository:
+
+| Command | What it does |
+| --- | --- |
+| `make run` | Builds and starts Math Tutor, installing QB64 first if needed. |
+| `make qb64` | Downloads and builds QB64 Phoenix Edition 4.6.0 in `.qb64/`. |
+| `make clean` | Removes `build/`: the compiled program and its saved settings. |
+| `make mrproper` | Does `make clean` and also removes `.qb64/`. |
+
+The program runs in `build/math_tutor/` with its own copy of `MATHTUT.DAT`. Settings
+saved in the program go there, and last until `make clean`.
+
+At the main menu, Ctrl-T opens Teacher Options. Saving needs a capital `Y`.
+
 ## What is missing
 
 The printout ends at line 391, `PRINT "SAVING"`, partway through the Teacher
