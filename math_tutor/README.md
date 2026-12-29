@@ -8,11 +8,13 @@ division, written by Steve D. deRosier in Microsoft QuickBASIC 4.5.
 | File | What it is |
 | --- | --- |
 | `MathTutor.pdf` | Scan of the original printout, six pages. |
-| `MATHTUT.BAS` | Transcription of that printout, with DOS line endings. |
+| `MATHTUT.BAS` | The program, transcribed from that printout, with DOS line endings. |
 
-`MATHTUT.BAS` keeps the original spelling, spacing and bugs. Its name is a guess
-based on `MATHTUT.DAT`, the data file the program reads; the printout doesn't
-give one.
+Commit `37fb756` has the exact transcription of the printout, with the original
+spelling, spacing and bugs. Later commits make corrections.
+
+The name `MATHTUT.BAS` is a guess based on `MATHTUT.DAT`, the data file the
+program reads; the printout doesn't give one.
 
 ## What is missing
 
@@ -31,8 +33,8 @@ The descriptions of the subroutines are inferred from the code that calls them.
 
 ## Handwritten notes on the printout
 
-The printout has three handwritten notes. None of these changes has been made in
-`MATHTUT.BAS`.
+The printout has three handwritten notes. Only the spelling fix (note 3) has been
+made in `MATHTUT.BAS`.
 
 ### 1. "- IF" (page 5, beside lines 290-291)
 
@@ -56,4 +58,5 @@ sized from `TOP` at startup (lines 6-10), but Teacher Options can change `TOP`
 ### 3. "- sp" (page 5, beside line 304)
 
 **Meaning:** "spelling", confirmed by the author. `"CORECT"` should be
-`"CORRECT"`. The same misspelling is on line 318, which isn't marked.
+`"CORRECT"`. The same misspelling was on line 318, which isn't marked. Both are
+fixed, along with the other misspelled words in the program.
