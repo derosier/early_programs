@@ -397,3 +397,8 @@ IF ANS$ = "4" THEN
  END IF
 END IF
 GOTO 800
+'*******
+' SETUP
+'*******
+900 COR = 0
+RETURN

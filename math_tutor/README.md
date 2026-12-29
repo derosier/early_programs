@@ -23,7 +23,7 @@ The printout ends at line 391, `PRINT "SAVING"`, partway through the Teacher
 Options "SAVE TO DISK" code. The rest is being reconstructed. The program does not
 run yet; these are still missing:
 
-- **Subroutines `900` and `1000`**, called before every lesson.
+- **Subroutine `1000`**, called before every lesson.
 - **Subroutine `1100`**, called after every lesson.
 - **`MATHTUT.DAT`**, read at startup. It holds three values: the number of
   problems (`TOP`), the low number (`LNUM`) and the high number (`TNUM`).
@@ -36,6 +36,8 @@ surviving code uses it.
 
 - **Saving settings:** writes the three settings to `MATHTUT.DAT`, then returns to
   the Teacher Options menu.
+- **`900`, setup:** resets the score before each lesson. In the surviving code only
+  the ALL lesson does that, so the others probably relied on a missing subroutine.
 
 ## Handwritten notes on the printout
 
