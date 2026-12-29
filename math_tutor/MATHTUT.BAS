@@ -402,3 +402,12 @@ GOTO 800
 '*******
 900 COR = 0
 RETURN
+'**************
+' PICK NUMBERS
+'**************
+1000 FOR X = 1 TO TOP
+ INUM(X) = INT(RND * (TNUM - LNUM + 1)) + LNUM
+ IINUM(X) = INT(RND * (TNUM - LNUM + 1)) + LNUM
+ IF ALL = 1 THEN SCIN(X) = INT(RND * 4) + 1
+NEXT
+RETURN
