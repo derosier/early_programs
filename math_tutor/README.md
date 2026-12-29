@@ -11,7 +11,8 @@ division, written by Steve D. deRosier in Microsoft QuickBASIC 4.5.
 | `MATHTUT.BAS` | The program, transcribed from that printout, with DOS line endings. |
 
 Commit `37fb756` has the exact transcription of the printout, with the original
-spelling, spacing and bugs. Later commits make corrections.
+spelling, spacing and bugs. Later commits make corrections. Line numbers in this
+file refer to that commit.
 
 The name `MATHTUT.BAS` is a guess based on `MATHTUT.DAT`, the data file the
 program reads; the printout doesn't give one.
