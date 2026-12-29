@@ -20,12 +20,11 @@ program reads; the printout doesn't give one.
 ## What is missing
 
 The printout ends at line 391, `PRINT "SAVING"`, partway through the Teacher
-Options "SAVE TO DISK" code. The rest is being reconstructed. The program does not
-run yet; these are still missing:
+Options "SAVE TO DISK" code. The rest has been reconstructed, as described below.
 
-- **Subroutine `1100`**, called after every lesson.
-- **`MATHTUT.DAT`**, read at startup. It holds three values: the number of
-  problems (`TOP`), the low number (`LNUM`) and the high number (`TNUM`).
+`MATHTUT.DAT`, read at startup, is still missing, and the program can't start
+without it. It holds three values: the number of problems (`TOP`), the low number
+(`LNUM`) and the high number (`TNUM`).
 
 ## What is reconstructed
 
@@ -39,6 +38,8 @@ surviving code uses it.
   the ALL lesson does that, so the others probably relied on a missing subroutine.
 - **`1000`, pick numbers:** fills both numbers of every problem at random, from the
   low number to the high number. For the ALL lesson it also picks the operations.
+- **`1100`, status screen:** shows how many answers were correct out of the total, as
+  the information screen describes.
 
 ## Handwritten notes on the printout
 
