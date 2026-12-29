@@ -19,18 +19,23 @@ program reads; the printout doesn't give one.
 
 ## What is missing
 
-The program does not run yet. The printout ends at line 391, `PRINT "SAVING"`,
-partway through the Teacher Options "SAVE TO DISK" code. Also missing:
+The printout ends at line 391, `PRINT "SAVING"`, partway through the Teacher
+Options "SAVE TO DISK" code. The rest is being reconstructed. The program does not
+run yet; these are still missing:
 
-- **Subroutines `900` and `1000`**, called before every lesson. They probably
-  pick the random numbers and, for the ALL lesson, the random operations.
-- **Subroutine `1100`**, called after every lesson. It is probably the status
-  screen described on the information screen: how many were correct out of the
-  total.
+- **Subroutines `900` and `1000`**, called before every lesson.
+- **Subroutine `1100`**, called after every lesson.
 - **`MATHTUT.DAT`**, read at startup. It holds three values: the number of
   problems (`TOP`), the low number (`LNUM`) and the high number (`TNUM`).
 
-The descriptions of the subroutines are inferred from the code that calls them.
+## What is reconstructed
+
+Everything below the `RECONSTRUCTED` comment line in `MATHTUT.BAS` is new code
+written in 2026 in the style of the original. It is a guess, based on how the
+surviving code uses it.
+
+- **Saving settings:** writes the three settings to `MATHTUT.DAT`, then returns to
+  the Teacher Options menu.
 
 ## Handwritten notes on the printout
 
