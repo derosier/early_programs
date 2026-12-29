@@ -9,6 +9,7 @@ division, written by Steve D. deRosier in Microsoft QuickBASIC 4.5.
 | --- | --- |
 | `MathTutor.pdf` | Scan of the original printout, six pages. |
 | `MATHTUT.BAS` | The program, transcribed from that printout, with DOS line endings. |
+| `MATHTUT.DAT` | Starter settings: 10 problems, using numbers 1 to 10. |
 
 Commit `37fb756` has the exact transcription of the printout, with the original
 spelling, spacing and bugs. Later commits make corrections. Line numbers in this
@@ -22,16 +23,18 @@ program reads; the printout doesn't give one.
 The printout ends at line 391, `PRINT "SAVING"`, partway through the Teacher
 Options "SAVE TO DISK" code. The rest has been reconstructed, as described below.
 
-`MATHTUT.DAT`, read at startup, is still missing, and the program can't start
-without it. It holds three values: the number of problems (`TOP`), the low number
-(`LNUM`) and the high number (`TNUM`).
+The original `MATHTUT.DAT` is also lost. The program reads it at startup and can't
+run without it. It holds three values: the number of problems (`TOP`), the low
+number (`LNUM`) and the high number (`TNUM`).
 
 ## What is reconstructed
 
-Everything below the `RECONSTRUCTED` comment line in `MATHTUT.BAS` is new code
-written in 2026 in the style of the original. It is a guess, based on how the
-surviving code uses it.
+`MATHTUT.DAT` and everything below the `RECONSTRUCTED` comment line in
+`MATHTUT.BAS` were written in 2026. The code follows the style of the original, but
+it is a guess, based on how the surviving code uses it.
 
+- **`MATHTUT.DAT`:** the values are new. With a high number of 10, the subtraction
+  lesson, which adds 10 to the first number, never gives a negative answer.
 - **Saving settings:** writes the three settings to `MATHTUT.DAT`, then returns to
   the Teacher Options menu.
 - **`900`, setup:** resets the score before each lesson. In the surviving code only
